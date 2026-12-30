@@ -1,0 +1,103 @@
+{
+   "checksum": "ae05742390351deb86ce58e0c45fcd6a",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13415219800716382",
+            "date_last_used": "0",
+            "guid": "2da7420d-4841-4d8a-88dd-c0ba2a674e89",
+            "id": "8",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Algorithms, Part II | Coursera",
+            "type": "url",
+            "url": "https://www.coursera.org/learn/algorithms-part2?irclickid=1jYTkl0GnxyZUVyXND0fZwm4Ukux1t35q0D%3AVo0&irgwc=1&afsrc=1&utm_medium=partners&utm_source=impact&utm_campaign=259799&utm_content=b2c&utm_campaignid=Class%20Central&utm_term=14726_CR_1213616_"
+         }, {
+            "date_added": "13418503581073344",
+            "date_last_used": "13425205024773397",
+            "guid": "e297a84c-e245-4b1f-9cd5-d1be0230a873",
+            "id": "9",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Learn Dynamic Programming with Animations – Full Course for Beginners - YouTube",
+            "type": "url",
+            "url": "https://www.youtube.com/watch?v=66hDgWottdA&t=3699s"
+         }, {
+            "date_added": "13418073882950662",
+            "date_last_used": "13429635892152176",
+            "guid": "58bbf180-0d77-4e04-910b-d6373a63be8b",
+            "id": "10",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Problemset - Codeforces",
+            "type": "url",
+            "url": "https://codeforces.com/problemset?order=BY_RATING_ASC&tags=1200-1200"
+         }, {
+            "date_added": "13425205008702348",
+            "date_last_used": "0",
+            "guid": "1dc998e9-78f8-422c-8948-5e3206a49fc7",
+            "id": "11",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "String Algorithms – Bangladesh Association of Problem Setters (BAPS) – Official Site of BAPS",
+            "type": "url",
+            "url": "https://baps-bgd.github.io/string-algorithms/"
+         }, {
+            "date_added": "13432497909794650",
+            "date_last_used": "0",
+            "guid": "bfcd74f9-0526-4928-9ca3-ad64324cdd6f",
+            "id": "12",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "তীব্র প্রয়োজনের মুহূর্তে রাসুল (সা.) যে আমল করতে বলেছেন | কালের কণ্ঠ",
+            "type": "url",
+            "url": "https://www.kalerkantho.com/online/Islamic-lifestylie/2026/08/29/1731749?fbclid=IwY2xjawT_9HxwZG9mBWV4dG4DYWVtAjEwAGJyaWQRMVFuSHpFbWg4TjJqblh3d2dzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEelUkucb_YmNaGY-rPbgE-j99_3fTg4RJWaVuoAzFfI0Dj9EpK5ifdvI3r6kw_aem_shyXguYvGdbQOOJgLaIWYQ"
+         }, {
+            "date_added": "13435760217341164",
+            "date_last_used": "0",
+            "guid": "63e30ba5-fd19-4ef6-baa5-f52490de9fe2",
+            "id": "13",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Word Break - LeetCode",
+            "type": "url",
+            "url": "https://leetcode.com/problems/word-break/description/"
+         } ],
+         "date_added": "13436039638604934",
+         "date_last_used": "0",
+         "date_modified": "13435760217341164",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "5",
+         "name": "Bookmarks bar",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13436039638604934",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "6",
+         "name": "Other bookmarks",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13436039638604934",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "7",
+         "name": "Mobile bookmarks",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CuABCr8BCIiBAhK4ASAAkgGjAQqgAQoOY2hyb21lX3N5bmNfYm0SBTUxIWJtGhIJtm5JeWtdBgARtm5JeWtdBgAiNAkAJj55a10GABADGVO1VaGwa65rIAEqHDUxIWJtL2ZkOjkxNjM3MjM1NTk0Njg4OTMxNjEiNAkAJj55a10GABADGVO1VaGwa65rIAEqHDUxIWJtL2ZkOjkxNjM3MjM1NTk0Njg4OTMxNjEpIh5KeWtdBgDqAQwI1cGk1gYQmI3Q1wMSACoYNTlLUTNBMWdUNFE2dW1LUG1rMjdVUT09SAMSwQEIBhK8AQocWWNTVG9udkVTUHdxQ3M0TDJjclZodjY4TDk4PRJmWjpBRHF0QVp4RTk5R0tWUmZpMDFGMDNvM3ZxNlAyMDFQaWNjeXpHTnJNcnFBRXFZSjhGbVdRQnNlcTUyOFRERjZBbWd4ZVF6NUdjUFAvWWFNSzgvSUhRUVFPbHpMYnB4bjRFZz09GAAgACgAMIDM+Mm3rZcDOABAAEocb1BWa2h3QlJiVjY1S0NXUjIrSU9OSFdvT3U4PWUAAAAAEsEBCAcSvAEKHG5qZ0R1ODhlQ3J2WHA4NnBEN2ZIR2NxRnA4OD0SZlo6QURxdEFaeFR0cHg3ZHFyQSsxTDVOVVQra2dRMGRQc0ZUT0o0cGV0dEp6VTJhRmZ0eXdTSlRxYzFpWHdRaE5GS29lVHZPcWRodzRCb2hjREN4TW9aTDlDZ1RCU3U3dSsxVlE9PRgAIAAoADCAzPjJt62XAzgAQABKHHl6TkIwMWNuNTRBN2NSVTB1VCsvUGdtVHRVbz1lAAAAABL0AQgKEu8BChxKZ3M2WTdzR0pablYzSkovWFJJa0hXM0JQSk09EmZaOkFEcXRBWnpoSEJYUlpNTTE3UVE2QUpBME80U2lWNkpvdWFCRzR0a0phSlFEM3JENWZPL2hQcWRYK0s4cCs4dHZpMVpMWTRVNHRWdEk4WDh4QWYyQU1TdUdNTkE1akdOSE53PT0YACAAKAAwp+y4m4zzlQM4yLLCls8zQMiywpbPM0ocaGRCWmRrem9tY05ReWpRYVZ0c0xlMjRVamxVPVonIiX/////AAAABNtHZmlFTG1INll5Sjk1RWg0NXpMVHM4anBhUU09ZafI6PAS9AEICRLvAQoceWMwYzlKOHhYWUhzOE5CNXVUS2E4TUMrbXpnPRJmWjpBRHF0QVp6aEhCWFJaTU0xN1FRNkFKQTBPNFNpNytNdlFiNWtNKzVvalV3cDJ6dDlkZDRSemV5VVhDU2ZjenpLRzNYUjFCOGZJY21mRnhhdHhBdHJTNENtQlVSOVMrbFNwdz09GAAgACgAMOPZ0MWN8pQDOJWLtePQM0CVi7Xj0DNKHDhtOFdCdmdVeGFpMFhqbktWU3h2WWNHNHdSUT1aJyIl/////wAAAATIeCtSUlJ3K2hmcnZSRE1tN1lIU2JXeUNDTTNzPWVQQsPSEvQBCAsS7wEKHFYvVU12WFBYZXFSMDdBV203d2xWd1RnelAxaz0SZlo6QURxdEFaemhIQlhSWk1NMTdRUTZBSkEwTzRTaTlvWkd3WFZGbkV6SnNzNFdES3NTeE5nRHJ1Ykxxeml2RWI4QloyMHY0WEpXUzJGUTVwbWlMdkJTYjcxN3VXZ1YzM3U4Z1E9PRgAIAAoADCEoMy5jfKUAzjA4vPe6TNAwOLz3ukzShxTYTRBUS9Mckk3a2FwRVVwMXJUVXVwRERoNWM9WiciJf////8AAAAE7S8vMFQrczAzUGRTbUlnSzdTei9TSzhqc1dqTT1l7jDfVxLvAQgIEuoBChxoL3JUeXhITWhhNGRDcFFWU2pGdWxQR1dJMHc9EmZaOkFEcXRBWnpoSEJYUlpNTTE3UVE2QUpBME80U2k5bWo2N2p6RGhhNWg5ejc0VnlyY0t1R3B2aGMrWjlUdWU4Vks0bmZoZkZLL25rNUVzUlZ3TjIzSUhYcmRraHo4UTZNZ0hnPT0YACAAKAAwzqWM07/PkgM4joXLxcQzQI6Fy8XEM0ocUzVWZ0hwaEpFTUZ3ek1Ia0lLNnZYUUUrM2RvPVoiIiD////+eFExZnpOR0U2cms0cmdXa2NiMVZLbXMrZHNnPWUbD9gsEvQBCA0S7wEKHGN3R0ViRFRvU0F0RFdVc2EzcGNDOU9QUXFkbz0SZlo6QURxdEFaemhIQlhSWk1NMTdRUTZBSkEwTzRTaUpCcTlUMVFBRmQyRzE5a0tQSW1YblZEZkxJcXZNbEQyNGUweUpzaFo1TElkSUppc3RpdHhBOVRaRExaU1RJM1JnVEJkamc9PRgAIAAoADCZ9LzVpqWXAzj9yYKIkTRA/cmCiJE0ShxuRERqVCtnOG5JVjdnbFFJMUtMT0pHT05XMTg9WiciJf////8AAAAE+0haOG01ajNVcE9LVzJONVpaQmN4S3lLbkZKND1lNDh6gxL0AQgMEu8BChx1dEF0YnFXSGE1MEU3UXJaUmZjcDdlSlk4NVU9EmZaOkFEcXRBWnpoSEJYUlpNTTE3UVE2QUpBME80U2lsTjR2SUtWa1pvN2V0TElFNGxUNDdSMTVLSno2UDFFdUgxa0lmU09YOHpvMXg3M0svdG0yUkQ2Y2IwT1V6dk4rdWxSRjJRPT0YACAAKAAwiOm4z63GlgM4p5C39IQ0QKeQt/SENEocejIwb1FJbi81dy9FUXhHRmZ5U2tSQUJPUkpJPVonIiX/////AAAABPZxR0ttRzJzZ0FDM1MzdUUrTGIwNFdCSitYa0k9ZchO/igSqQEIBRKkAQoceXhKLzZmdmtlY3I3a3A1RVF6QjR0V0xwZGJFPRJOWjpBRHF0QVp6TDFDNXNJYk9MSWs3Y0V5UkxTTmlVNzN6Y2FHK2Y1WDFnNURSQVNJdHdDWVNGTGgvMEtVc0w4bDlPQmV2MXladlNLd3NTGAAgACgAMIDM+Mm3rZcDOABAAEocYVJDV0xnaEY5YjVJbnFLSUR2dUovanZRa0ZjPWUAAAAAMAE4AA==",
+   "version": 1
+}

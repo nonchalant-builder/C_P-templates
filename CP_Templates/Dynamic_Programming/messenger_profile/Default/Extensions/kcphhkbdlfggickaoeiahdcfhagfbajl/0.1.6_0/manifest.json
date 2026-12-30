@@ -1,0 +1,24 @@
+{
+   "background": {
+      "service_worker": "background.js"
+   },
+   "chrome_url_overrides": {
+      "newtab": "data/tab/tab.html"
+   },
+   "description": "Open a blank dark or white tab rather than the default browser's new tab page.",
+   "homepage_url": "https://mybrowseraddon.com/blank-new-tab.html",
+   "icons": {
+      "128": "data/icons/128.png",
+      "16": "data/icons/16.png",
+      "32": "data/icons/32.png",
+      "48": "data/icons/48.png",
+      "64": "data/icons/64.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAjgLG3KGZsp5KSznioAjfLog5kglW4JLmrzDsNFYAwXcd72ZIuCiQk6RcKOEIcEfZwi9MlvXF4yoBggIMfIAzVwFiGy3OjEjTh6RvvH+YYR/cFUkSboe+yS+DTCEeMEV/vJu+n8E8xGWnjg8SU5+tfjSFj/+CpE7qUKXapp3GgTvbOTBXXMb2/lj32uBhWv61pxVTj1vz0SyE70Zo6UBkaCtpbn8/X9dgDTudp42OhIwS+MYCqsE8UWtXd0yodcgxF4EUDIQaRvaW11vMBeL9Y/1IIt9w+abBSnh5N3kklR9Gq5r+9F1siJAUZ1Jp9IJ9MT3NzrFUYJEvY7B9CgP4qQIDAQAB",
+   "manifest_version": 3,
+   "name": "Dark New Tab",
+   "offline_enabled": true,
+   "permissions": [ "storage" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "0.1.6"
+}

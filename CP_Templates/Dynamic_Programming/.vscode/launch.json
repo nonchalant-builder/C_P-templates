@@ -1,0 +1,80 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Me",
+      "request": "launch",
+      "mainClass": "Me",
+      "projectName": "Dynamic_Programming_f04e3ef3"
+    },
+    {
+      "type": "java",
+      "name": "Inherit",
+      "request": "launch",
+      "mainClass": "Inherit",
+      "projectName": "Dynamic_Programming_f04e3ef3"
+    },
+    {
+      "type": "java",
+      "name": "SS",
+      "request": "launch",
+      "mainClass": "SS",
+      "projectName": "Dynamic_Programming_f04e3ef3"
+    },
+    {
+      "type": "java",
+      "name": "StringSubstring",
+      "request": "launch",
+      "mainClass": "StringSubstring",
+      "projectName": "Dynamic_Programming_f04e3ef3"
+    },
+    {
+      "type": "java",
+      "name": "test",
+      "request": "launch",
+      "mainClass": "test",
+      "projectName": "Dynamic_Programming_f04e3ef3"
+    },
+    {
+      "type": "java",
+      "name": "Client",
+      "request": "launch",
+      "mainClass": "Client",
+      "projectName": "Dynamic_Programming_f04e3ef3"
+    },
+    {
+      "type": "java",
+      "name": "Server",
+      "request": "launch",
+      "mainClass": "Server",
+      "projectName": "Dynamic_Programming_f04e3ef3"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "Main",
+      "projectName": "Dynamic_Programming_f04e3ef3"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "s:/Camp/Dynamic_Programming",
+      "program": "s:/Camp/Dynamic_Programming/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}

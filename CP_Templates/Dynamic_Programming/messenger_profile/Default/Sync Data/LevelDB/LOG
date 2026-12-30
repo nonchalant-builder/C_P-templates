@@ -1,0 +1,57 @@
+2026/10/09-23:12:37.863 585c Reusing MANIFEST S:\Camp\Dynamic_Programming\messenger_profile\Default\Sync Data\LevelDB/MANIFEST-000001
+2026/10/09-23:12:37.864 585c Recovering log #3
+2026/10/09-23:12:37.864 585c Reusing old log S:\Camp\Dynamic_Programming\messenger_profile\Default\Sync Data\LevelDB/000003.log 
+2026/10/09-23:14:01.961 3534 Level-0 table #5: started
+2026/10/09-23:14:01.965 3534 Level-0 table #5: 177610 bytes OK
+2026/10/09-23:14:01.968 3534 Delete type=0 #3
+2026/10/09-23:14:06.482 3534 Level-0 table #7: started
+2026/10/09-23:14:06.485 3534 Level-0 table #7: 122423 bytes OK
+2026/10/09-23:14:06.488 3534 Delete type=0 #4
+2026/10/09-23:14:11.976 3534 Level-0 table #9: started
+2026/10/09-23:14:11.981 3534 Level-0 table #9: 122506 bytes OK
+2026/10/09-23:14:11.984 3534 Delete type=0 #6
+2026/10/09-23:14:16.203 3534 Level-0 table #11: started
+2026/10/09-23:14:16.211 3534 Level-0 table #11: 122416 bytes OK
+2026/10/09-23:14:16.213 3534 Delete type=0 #8
+2026/10/09-23:14:19.671 3534 Level-0 table #13: started
+2026/10/09-23:14:19.675 3534 Level-0 table #13: 122911 bytes OK
+2026/10/09-23:14:19.678 3534 Delete type=0 #10
+2026/10/09-23:14:22.892 3534 Level-0 table #15: started
+2026/10/09-23:14:22.895 3534 Level-0 table #15: 122422 bytes OK
+2026/10/09-23:14:22.896 3534 Delete type=0 #12
+2026/10/09-23:14:22.896 3534 Compacting 4@0 + 1@1 files
+2026/10/09-23:14:22.900 3534 Generated table #16@0: 4 keys, 1517 bytes
+2026/10/09-23:14:22.900 3534 Compacted 4@0 + 1@1 files => 1517 bytes
+2026/10/09-23:14:22.901 3534 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/10/09-23:14:22.901 3534 Delete type=2 #7
+2026/10/09-23:14:22.901 3534 Delete type=2 #9
+2026/10/09-23:14:22.901 3534 Delete type=2 #11
+2026/10/09-23:14:22.901 3534 Delete type=2 #13
+2026/10/09-23:14:22.901 3534 Delete type=2 #15
+2026/10/09-23:14:23.935 3534 Level-0 table #18: started
+2026/10/09-23:14:23.937 3534 Level-0 table #18: 122422 bytes OK
+2026/10/09-23:14:23.939 3534 Delete type=0 #14
+2026/10/09-23:14:25.267 3534 Level-0 table #20: started
+2026/10/09-23:14:25.270 3534 Level-0 table #20: 122422 bytes OK
+2026/10/09-23:14:25.271 3534 Delete type=0 #17
+2026/10/09-23:14:27.389 3534 Level-0 table #22: started
+2026/10/09-23:14:27.393 3534 Level-0 table #22: 122416 bytes OK
+2026/10/09-23:14:27.395 3534 Delete type=0 #19
+2026/10/09-23:14:34.675 c7c Level-0 table #24: started
+2026/10/09-23:14:34.681 c7c Level-0 table #24: 123738 bytes OK
+2026/10/09-23:14:34.682 c7c Delete type=0 #21
+2026/10/09-23:14:34.682 c7c Compacting 4@0 + 1@1 files
+2026/10/09-23:14:34.689 c7c Generated table #25@0: 24 keys, 3914 bytes
+2026/10/09-23:14:34.689 c7c Compacted 4@0 + 1@1 files => 3914 bytes
+2026/10/09-23:14:34.690 c7c compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/10/09-23:14:34.691 c7c Delete type=2 #16
+2026/10/09-23:14:34.691 c7c Delete type=2 #18
+2026/10/09-23:14:34.691 c7c Delete type=2 #20
+2026/10/09-23:14:34.691 c7c Delete type=2 #22
+2026/10/09-23:14:34.691 c7c Delete type=2 #24
+2026/10/09-23:14:41.497 3534 Level-0 table #27: started
+2026/10/09-23:14:41.503 3534 Level-0 table #27: 123518 bytes OK
+2026/10/09-23:14:41.504 3534 Delete type=0 #23
+2026/10/09-23:16:00.075 585c Level-0 table #29: started
+2026/10/09-23:16:00.079 585c Level-0 table #29: 148893 bytes OK
+2026/10/09-23:16:00.082 585c Delete type=0 #26
