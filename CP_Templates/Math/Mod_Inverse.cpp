@@ -1,7 +1,7 @@
 #include<bits/stdc++.h>
 
 using namespace std;
-using ll = long long;
+using _int64 = long long;
 #define nl "\n"
 
 
@@ -30,13 +30,13 @@ void extended_euclude(int A,int M)
     }
 
     extended_euclude(M,A%M);
-    ll temp = x;
+    _int64 temp = x;
     x = y;
     y = temp - (A/M)*y;
 }
 
-ll binary_expo(ll a,ll n,ll mod){
-    ll res = 1;
+_int64 binary_expo(_int64 a,_int64 n,_int64 mod){
+    _int64 res = 1;
     a %= mod;
 
     while(n){
@@ -54,7 +54,7 @@ int32_t main(){
     ios::sync_with_stdio(0);
     cin.tie(0);
 
-    ll a,mod;
+    _int64 a,mod;
     cin >> a >> mod;
     extended_euclude(a,mod);
 
