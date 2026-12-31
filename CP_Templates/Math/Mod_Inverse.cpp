@@ -34,7 +34,7 @@ void extended_euclude(int A,int M)
     x = y;
     y = temp - (A/M)*y;
 }
- int64 binary_expo (int64 a int64 n int64 mod){
+ int64 binary_expo (int64 a ,int64 n, int64 mod){
  int64 res = 1;
     a %= mod;
 
